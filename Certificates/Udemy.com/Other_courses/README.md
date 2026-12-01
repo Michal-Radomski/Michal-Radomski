@@ -1,0 +1,3 @@
+# Screenshots of completed other courses on Udemy.com
+
+<img alt="Screenshot of Udemy certificate" src="01_Computer_hardware.jpg">
